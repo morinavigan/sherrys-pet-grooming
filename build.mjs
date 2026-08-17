@@ -5,7 +5,10 @@ import { business, images, services, reviews, faqs } from './src/data.js';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dist = join(root, 'dist');
-const siteUrl = (process.env.SITE_URL || business.siteUrl).replace(/\/$/, '');
+const vercelProductionUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : '';
+const siteUrl = (process.env.SITE_URL || vercelProductionUrl || business.siteUrl).replace(/\/$/, '');
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const icon = (name) => `<svg aria-hidden="true"><use href="/icons.svg#${name}"/></svg>`;
 const img = (item, cls='', eager=false) => `<img class="${cls}" src="${item.src}" alt="${esc(item.alt)}" width="${item.width}" height="${item.height}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
