@@ -1,0 +1,10 @@
+{
+  "name": "sherrys-pet-grooming",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs"
+  }
+}

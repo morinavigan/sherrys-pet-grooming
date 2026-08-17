@@ -1,0 +1,49 @@
+# Dependencies and generated builds
+node_modules/
+.next/
+.output/
+dist/
+.vercel/
+.openai/
+.vinext/
+.wrangler/
+
+# Environment files, credentials, and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secret/
+credentials/
+*api-key*
+*apikey*
+
+# Caches and logs
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+.eslintcache
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Replaced mockup source imagery (not used by the current build)
+src/assets/hero-groomer-dog.*
+src/assets/puppy-first-groom.*
+src/assets/care-nails-detail.*
+src/assets/groomer-poodle-pomeranian.*
